@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Copy of ParentGuard AI",
+  "description": "A family coordination system with AI-powered document scanning, smart task generation, and role-based access control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
